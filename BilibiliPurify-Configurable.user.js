@@ -14,11 +14,11 @@
 // LICENSE 文件中的许可条款。
 // 为尊重原作者及方便用户追溯项目来源，衍生版本请保留
 // 原始版权声明、作者信息及原项目链接；修改者可注明：
-// RevenLiu (modified by 你的名字)
+// RevenLiu (modified by ZephyrIsla)
 // @icon         https://raw.githubusercontent.com/RevenLiu/BilibiliPurify/main/Icon.png
-// @homepage     https://github.com/RevenLiu/BilibiliPurify
+// @homepage     https://github.com/ZephyrIsla/BilibiliPurify-Configurable
 // Modified edition: 可配置版（分类设置面板 + 逐项开关），基于 BilibiliPurify 2.1.0 修改；原作者 RevenLiu
-// @supportURL   https://github.com/RevenLiu/BilibiliPurify/issues
+// @supportURL   https://github.com/ZephyrIsla/BilibiliPurify-Configurable/issues
 // @match        https://www.bilibili.com/
 // @match        https://www.bilibili.com/?*
 // @match        https://www.bilibili.com/*
