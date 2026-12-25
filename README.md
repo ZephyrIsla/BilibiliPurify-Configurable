@@ -1,3 +1,33 @@
+# Bilibili 纯粹化（可配置版）· BilibiliPurify Configurable
+
+基于 [RevenLiu/BilibiliPurify](https://github.com/RevenLiu/BilibiliPurify) **v2.1.0** 改造的独立油猴脚本（Tampermonkey / Violentmonkey）。
+
+- 保留原脚本全部净化功能（首页跳搜索、隐藏广告/推荐/评论区/量化数据/直播消费引导、搜索页相关性过滤+封面模糊、取消自动连播、自动关弹幕……）
+- **新增按主题分类的设置面板**：左侧半隐藏齿轮（与 BE 侧边图标同款，位于 BE 图标正下方）或油猴菜单打开，**216 个开关**按 7 个主题分组、逐条点击开启/关闭，设置持久保存、**所有 B 站子域与标签页统一生效**（详细说明请看[README(2)](https://github.com/ZephyrIsla/BilibiliPurify-Configurable/blob/main/README(2).md)）
+- 仍然是**一个独立油猴脚本**（直接替换原来的 BilibiliPurify，不需要额外脚本，也不是 BE 组件——这样保住 `document-start` 无闪烁、全部子域生效）
+
+- 脚本文件：**`BilibiliPurify-Configurable.user.js`**（单文件、无第三方依赖，改自原 2.1.0；保留原作者 MIT 声明、链接；作者标注 `modified by WorkBuddy`）
+
+<img width="896" height="440" alt="image" src="https://github.com/user-attachments/assets/10424e8a-be23-4022-9797-e473e3481e1b" />
+
+
+---
+
+## 一、安装
+
+1. 在 Tampermonkey / Violentmonkey 里**停用或删除原版 Bilibili Purify**（避免两份同时跑）
+2. Tampermonkey 管理面板 → 添加新脚本（或直接把 `BilibiliPurify-Configurable.user.js` 拖进浏览器/用「导入文件」）
+3. 保存后刷新任意 B 站页面
+4. 打开设置面板（两种方式任选）：
+   - 页面左侧边缘的**半隐藏齿轮**按钮（与 Bilibili-Evolved 侧边图标同款样式，自动定位在 BE 图标组正下方；未安装/未加载 BE 时固定在左侧垂直居中偏下）
+   - Tampermonkey 扩展图标 → 菜单命令 **「Bilibili 纯粹化：打开设置面板」**
+5. 面板里所有开关**默认全开**（= 原版 2.1.0 的全部效果）；不想要哪个点掉即可，设置自动保存，下次打开自动恢复
+
+> 首次运行如果原版还在启用，两份脚本会重复注入 CSS/监听；务必只留这一份。
+</br>
+
+---
+
 # Bilibili Purify 2.0 / Bilibili 纯粹化 2.0
 
 一个应用于 **Bilibili** 平台的篡改猴脚本（Tampermonkey UserScript）。
