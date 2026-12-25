@@ -3,7 +3,7 @@
 基于 [RevenLiu/BilibiliPurify](https://github.com/RevenLiu/BilibiliPurify) **v2.1.0** 改造的独立油猴脚本（Tampermonkey / Violentmonkey）。
 
 - 保留原脚本全部净化功能（首页跳搜索、隐藏广告/推荐/评论区/量化数据/直播消费引导、搜索页相关性过滤+封面模糊、取消自动连播、自动关弹幕……）
-- **新增按主题分类的设置面板**：左侧半隐藏齿轮（与 BE 侧边图标同款，位于 BE 图标正下方）或油猴菜单打开，**216 个开关**按 7 个主题分组、逐条点击开启/关闭，设置持久保存、**所有 B 站子域与标签页统一生效**（详细说明请看[README(2)](https://github.com/ZephyrIsla/BilibiliPurify-Configurable/blob/main/README(2).md)）
+- **新增按主题分类的设置面板**：左侧半隐藏齿轮（与 Bilibili Evolved 侧边图标同款，位于 BE 图标正下方）或油猴菜单打开，**216 个开关**按 7 个主题分组、逐条点击开启/关闭，设置持久保存、**所有 B 站子域与标签页统一生效**（详细说明请看[README(2)](https://github.com/ZephyrIsla/BilibiliPurify-Configurable/blob/main/README(2).md)）
 - [改动&修复](https://github.com/ZephyrIsla/BilibiliPurify-Configurable/blob/main/README(2).md#%E4%BA%94%E7%9B%B8%E6%AF%94%E5%8E%9F%E7%89%88-210-%E7%9A%84%E4%BB%A3%E7%A0%81%E6%94%B9%E5%8A%A8)
 - 仍然是**一个独立油猴脚本**（直接替换原来的 BilibiliPurify，不需要额外脚本，也不是 BE 组件——这样保住 `document-start` 无闪烁、全部子域生效）
 
